@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "dataSource": "海运 Freightos Baltic Index (FBX)：https://fbx.freightos.com/ ；空运 Freightos Air Index：Freightos 官方周报 https://www.freightos.com/freight-resources/",
   "note": "海运为 Freightos Baltic Index (FBX) 即期运价($/FEU 40尺柜)，空运为 Freightos Air Index($/kg)，原油为 EIA 官方月度现货均价($/桶)。所有数值均可溯源到原始发布方，月度值为该月各期读数的算术平均，用了哪几期见 monthlySources。无法核实的数据不予收录；缺读数的月份为 null，不插值、不推算。",
   "months": [
@@ -24,7 +24,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "routes": {
     "中国→美西 (FBX01)": {
@@ -50,7 +51,8 @@
         6212,
         7017,
         7860,
-        8266
+        8266,
+        8196
       ],
       "air_per_kg": [
         5.73,
@@ -74,7 +76,8 @@
         6.16,
         6.06,
         6.5,
-        null
+        null,
+        9.25
       ]
     },
     "中国→美东 (FBX03)": {
@@ -100,7 +103,8 @@
         9002,
         9327,
         9665,
-        9834
+        9834,
+        9752
       ],
       "air_per_kg": [
         5.73,
@@ -124,7 +128,8 @@
         6.16,
         6.06,
         6.5,
-        null
+        null,
+        9.25
       ]
     },
     "中国→北欧 (FBX11)": {
@@ -150,7 +155,8 @@
         5575,
         5047,
         4181,
-        3378
+        3378,
+        3463
       ],
       "air_per_kg": [
         3.35,
@@ -174,7 +180,8 @@
         4.03,
         4.19,
         null,
-        3.58
+        3.58,
+        4.8
       ]
     }
   },
@@ -201,7 +208,8 @@
       83.76,
       91.08,
       114.16,
-      123.93
+      123.93,
+      null
     ],
     "wti": [
       75.74,
@@ -225,12 +233,13 @@
       80.46,
       83.9,
       97.31,
-      102.07
+      102.07,
+      null
     ],
     "unit": "$/barrel",
     "source": "EIA 美国能源信息署官方月度现货均价 — Brent: RBRTE https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M ；WTI: RWTC https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=M",
     "note": "EIA 通常滞后约1个月发布，未发布的月份为 null，不做推算。",
-    "lastFetched": "2026-11-30"
+    "lastFetched": "2026-12-02"
   },
   "monthlySources": {
     "2026-06": {
@@ -751,159 +760,66 @@
         }
       ],
       "reportCount": 15
+    },
+    "2026-11": {
+      "method": "15 期读数算术平均",
+      "reports": [
+        {
+          "date": "2026-11-02",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-11-04",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-11-06",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-11-09",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-11-10",
+          "url": "https://www.freightos.com/freight-resources/la-lb-strike-deadline-extended-dem-win-increasing-trade-uncertainty-november-10-2026-update/",
+          "source": "Freightos Weekly Update"
+        },
+        {
+          "date": "2026-11-11",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-11-13",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-11-16",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        }
+      ],
+      "reportCount": 15
     }
   },
   "pendingReadings": [
     {
-      "date": "2026-11-02",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8340,
-        "east_coast": 9911,
-        "north_europe": 3595
-      }
-    },
-    {
-      "date": "2026-11-04",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8340,
-        "east_coast": 9911,
-        "north_europe": 3595
-      }
-    },
-    {
-      "date": "2026-11-06",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8340,
-        "east_coast": 9911,
-        "north_europe": 3595
-      }
-    },
-    {
-      "date": "2026-11-09",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8245,
-        "east_coast": 9708,
-        "north_europe": 3422
-      }
-    },
-    {
-      "date": "2026-11-10",
+      "date": "2026-12-01",
       "source": "Freightos Weekly Update",
-      "title": "LA/LB strike deadline extended; Dem win increasing trade uncertainty – November 10, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/la-lb-strike-deadline-extended-dem-win-increasing-trade-uncertainty-november-10-2026-update/",
+      "title": "New tariffs could spur more frontloading – December 1, 2026 Update",
+      "url": "https://www.freightos.com/freight-resources/new-tariffs-could-spur-more-frontloading-december-1-2026-update/",
       "values": {
-        "air_cn_eu": 4.87
+        "air_cn_us": 10.75
       }
     },
     {
-      "date": "2026-11-11",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8245,
-        "east_coast": 9708,
-        "north_europe": 3422
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8245,
-        "east_coast": 9708,
-        "north_europe": 3422
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8459,
-        "east_coast": 9848,
-        "north_europe": 3407
-      }
-    },
-    {
-      "date": "2026-11-17",
-      "source": "Freightos Weekly Update",
-      "title": "US air cargo recovering from outage; new US-CN tensions ahead of talks – November 17, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/",
-      "values": {
-        "air_cn_us": 9.25
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "source": "Freightos Weekly Update",
-      "title": "How to Price Ocean Freight: A Forwarder’s Method",
-      "url": "https://www.freightos.com/freight-resources/how-to-price-ocean-freight-a-forwarders-method/",
-      "values": {
-        "west_coast": 8245,
-        "east_coast": 9708,
-        "north_europe": 3422
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 8459,
-        "east_coast": 9848,
-        "north_europe": 3407
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 7985,
-        "east_coast": 9854,
-        "north_europe": 3374
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 7985,
-        "east_coast": 9854,
-        "north_europe": 3374
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "source": "Freightos Weekly Update",
-      "title": "Transpac ocean rates finally ease; US tariff announcement coming, but new duties could be months away – November 25, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/",
-      "values": {
-        "air_cn_eu": 4.74
-      }
-    },
-    {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "source": "FBX ticker",
       "url": "https://fbx.freightos.com/",
       "title": "Freightos Baltic Index",
