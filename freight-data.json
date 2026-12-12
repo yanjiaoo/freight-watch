@@ -1,6 +1,36 @@
 [
   {
     "id": "fw_auto_001",
+    "title": "World Container Index – 10 December 2026",
+    "date": "2026-12-11",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "World Container Index – 10 December 2026  Daily Cargo News",
+    "source": "Daily Cargo News",
+    "links": [
+      {
+        "label": "Daily Cargo News",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lZkJ2NWQ5WWl5ODJwdmxucWVjWVBETnBUUmttenY3QzBrQW1aSDJxaW8yUU05dFNJdFhoNEwwUEpONDVxQ3EwS1dfbFNqSjJHUlpKWFRGdnlMMzVQVEo2Y2pCQUQ5cE9TekZ6bm56R0FtUzJyaU9oVdIBiAFBVV95cUxQYWlVdzV6cnpyTUJNeE5uYU5TWmNWeDU5bVYxT1IyVDhQY2tOVE5oUjdRNm1ZRE1FX09vYW1CQndwelhiWHZXNFRPbU5oeW9uc0xXZGZKTERQTVFFeDNhR0NWd09ab2ZQMDNoNWF4UTZfMGRCOWpHclQxUGJ2MW5RRlJKd2Z2LVhi?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_002",
+    "title": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand",
+    "date": "2026-12-11",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand  L'Observateur",
+    "source": "L'Observateur",
+    "links": [
+      {
+        "label": "L'Observateur",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGVhZENLcS1SRk9zTzNOTVBQZ2JYMXpBNVRQTFNRS1NnUllpcUNNdFBySFRyNTc5b1hNdjdybUhWNHZMbE4wZ1NGakZYbnpYcXhINE9PTGI5T0RrajVmWHZuRml2dkI0d2UwbGh3TnBhYWk3ak5xSEowSjFadnJnNWFmNksxdmVXV2ZoX3JEcnJsRzJqcE10YllsdWZxWWprVnVJNVNna0pRcms?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_003",
     "title": "Freightos Weekly Update: Asia–Europe rates surge as Transpacific prices continue to ease",
     "date": "2026-12-09",
     "route": "",
@@ -15,62 +45,32 @@
     ]
   },
   {
-    "id": "fw_auto_002",
-    "title": "Container Freight Rates Flat as U.S. Route Falls and Europe Rises",
-    "date": "2026-12-09",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Container Freight Rates Flat as U.S. Route Falls and Europe Rises  조선일보",
-    "source": "조선일보",
-    "links": [
-      {
-        "label": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON19nRTB6cjE4cFoxRnFvYTZWTnVDVHlzTkN1VG9Gd2hfQU5zQVNsVF9UOGFVa01CNy1FTVBYa3JvZ1AxVng0Sl8tVFRPQjhKaGp3ZkVEa1dDTllualh0eDI1Y1ZqdHdlU1dDdHNnTkxxaU1ibEsxOTdKR0Z6Mk5jOUEtd1hmMVpS?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_003",
-    "title": "Ningbo Ocean Shipping insists car carrier push is no bet on high freight rates",
-    "date": "2026-12-09",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Ningbo Ocean Shipping insists car carrier push is no bet on high freight rates  TradeWinds News",
-    "source": "TradeWinds News",
-    "links": [
-      {
-        "label": "TradeWinds News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGNBSlJBRklUUmlpWkQ0UmNFMHRld1pMRDRJSFk1RzlfLWxxTWpWMlktamNvUGRvVzVpR0kzZ1AtNV9CeWN0enloWE1lZ2tET045dXVUNldpX2FOaHBET1hGTGhTeEZQeC1QUjJPY1EwQWNxeGV2UnZiUmdFeVUyRF9TTGtNdXFZT1RONndtUVIxbFM4aEdBME1zZmk2ekxmVWFuZUdnX0xiQkJtQW4yUmJUMWI3bmFIM0YtbENjTm05QXhqMVFIMw?oc=5"
-      }
-    ]
-  },
-  {
     "id": "fw_auto_004",
-    "title": "U.S. refrigerated freight costs forecast to rise 11% in 2027",
-    "date": "2026-12-08",
+    "title": "Drewry WCI declines 3.4%, but freight rates set to rebound",
+    "date": "2026-11-27",
     "route": "",
     "mode": "Freightos周报",
-    "summary": "U.S. refrigerated freight costs forecast to rise 11% in 2027  FreshPlaza",
-    "source": "FreshPlaza",
+    "summary": "Drewry WCI declines 3.4%, but freight rates set to rebound  Fibre2Fashion",
+    "source": "Fibre2Fashion",
     "links": [
       {
-        "label": "FreshPlaza",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDViRWlWYTU2RTkxZEV0VFRKY1loeThZRFUxTkgtVWtQRzZjcHlJNDN4ZDR4NUhSa20zeFQyenBjX3BFRmtmNkxITFYyT1pLYnRxNV8yTERsa0dJbGZCOWhnVnpoYXRfZHRVVGktLXJZUEk5ZXJiNnYyUXZ6Z3F0c3pLR0J3WEVqeHJJb2JRM0IyYURsbEVpa3J6QjlJc3JIYm1pSVdpVG1WWVN6ZWwxS28xUDdZMW8?oc=5"
+        "label": "Fibre2Fashion",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXJoTkljYmtiTkZLcXVqanZraklLVVZiSHBCME1KdWo2YldDT1M0V2VsWUhvVnZXM3d4WVI3cEI2aTFzaVU1S1JWbDFyeWFBel9Eb0pfTjY1WGwtRXUzMWoyZ0xkal9NZ1NlZGhQZlRzajZsY2FtN3hOY05lRHpDOGJTdXdleWNucGNwck5VZWZzOWZjcUZwTjE5cVhwZG4xYmJZbUNYOG1nXzBkM1NUQl9nZHB0NnE4djNEVlp4SnlfS0Rabmk1NHhxWExTaU5DcDVFUw?oc=5"
       }
     ]
   },
   {
     "id": "fw_auto_005",
-    "title": "C.H. Robinson highlights freight capacity shifts and trade uncertainty heading into 2027",
-    "date": "2026-12-08",
+    "title": "Drewry: The World Container Index decreased 3% this week 48-2026",
+    "date": "2026-11-27",
     "route": "",
     "mode": "Freightos周报",
-    "summary": "C.H. Robinson highlights freight capacity shifts and trade uncertainty heading into 2027  Container News",
-    "source": "Container News",
+    "summary": "Drewry: The World Container Index decreased 3% this week 48-2026  Shipping Telegraph",
+    "source": "Shipping Telegraph",
     "links": [
       {
-        "label": "Container News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT3N3UzltTzRteUo4ZElXaXY4MEJaRGVZekZMX0hOYzk4Ni03eklkaFN0TjJ1ODZCZG94ekNpSnhlVXBzbFVScXBxYXN1YU5xYzh0V3R5clp5RDJHZ002UnotUFZfWHRzNllHSVdRdGk1REFiYXMyNUNHYko2MHNSZV9FUW05Sjd1N2dxS3lUV3dxWWR4VzB0Tk1QYk1QeFFJdjVYdDB4OUJkT0pjWWV0VDV4dTZRdw?oc=5"
+        "label": "Shipping Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMloxTWlHbXNTUlRsc240eml5ckhyQk5QU3hlTjJlTWVROHoyV1lKUHZvblVicFpSR3VVaUNBUTUwQWZvdzd2aVJSdzJGckNrTDhueDFxbkd3V0ltMzVLQXg3RDk4Mnc0Q3pWaklfcERzeHVQTHJCc1AxTFNPQTBad0wta000d09mYUNNeVVHcVptRDk3VmtxaXEtOUxsOF9GMnNxZF9uX0t0QQ?oc=5"
       }
     ]
   },
@@ -91,16 +91,16 @@
   },
   {
     "id": "fw_auto_007",
-    "title": "Drewry WCI further down 1.9% on declining freight rates",
-    "date": "2026-11-13",
+    "title": "Five Reputable China to USA Freight Forwarders in 2026: Advancing International Logistics Solutions",
+    "date": "2026-10-30",
     "route": "",
     "mode": "Freightos周报",
-    "summary": "Drewry WCI further down 1.9% on declining freight rates  Fibre2Fashion",
-    "source": "Fibre2Fashion",
+    "summary": "Five Reputable China to USA Freight Forwarders in 2026: Advancing International Logistics Solutions  EIN Presswire",
+    "source": "EIN Presswire",
     "links": [
       {
-        "label": "Fibre2Fashion",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHRCMDZmZ1BPNGdUVkJvSHFIampNZjBDbjRTM1BkSDYwN3FKd3luQVp4bGZReU02QU9CUE9CUWgxTTF1QU04UjVZeGhGRUt5UmxMRWFyVFRjeDcyaGVER3pKQnh4NnJaaDI1LTBGUXVDVms4WWNDQ0drS2pBWmVJQk1GeDc1WnE5NlRCa1RtOEdpUjVVMzNpV3NfWnJCSGlBbGdSWHI2Z0pNMi03TDJOdXdVcHFOcWloTVRRd0Q5SldEUjg?oc=5"
+        "label": "EIN Presswire",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVDhrZW15SXZpRm03RXRzdnpTeHBtbmdfVlFaczhlNXFoeDkzc0d3V3RvZTVIUVQyYzRaQUI4VnBhbW5QZ0NIYjUxLS1VRXRoaElOOFAtaWxkblUxWFh1TFJhWUlUbk5ZQmtWbkVLLWZnVWpyWVI2WjZjN3A1Q1RIbmJySmF6QjQwd283RDVuMGZLaUNtYmFCRDhmdDNaVXBCTTBGN29sQ2N5YmFScDM5LTUyNzFoLTNTUDI2d0s3Yl9vV0dGeTZOWDN6XzV3Vk4yME5ONFhoaWFndGNyeEE?oc=5"
       }
     ]
   },
