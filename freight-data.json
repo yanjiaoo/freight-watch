@@ -1,6 +1,81 @@
 [
   {
     "id": "fw_auto_001",
+    "title": "Freightos Weekly Update: Transpac and Asia-Europe ocean rates continue to diverge",
+    "date": "2026-12-16",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Freightos Weekly Update: Transpac and Asia-Europe ocean rates continue to diverge  Container News",
+    "source": "Container News",
+    "links": [
+      {
+        "label": "Container News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZnVYazYxd1lnTDBvOFpZMmRGRkcyaHV5U1RKOVhNRHRZM3RPMldSN05fMFk1bFRKNFhKWTdOcUhHeDJwUkNoUUxhRGsyWHJycncwU3MzYmV4d08tU05OQUNlLU8wWFNrcU5iYVJ3LVdRSTY2cjRwV3hjbmU5bGc3S2daQ0JTdnlFUWs2VnRZME9icnhKemsxYWRILVFYR1BVUTdVRUk0Y1R2Ynct?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_002",
+    "title": "Global Container Freight Rates Rise for Third Consecutive Week",
+    "date": "2026-12-16",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Global Container Freight Rates Rise for Third Consecutive Week  조선일보",
+    "source": "조선일보",
+    "links": [
+      {
+        "label": "조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSldBM3ZCTXdfQUpWemk0NTFENXJZel9WcEF2YS1WajJYVWhVVS1QYTdvZ1NlcWpFUF9hRVdDay02XzJMQ2o3NmZKeTcyNDgyMkdwV0NadF9DbDBPNERhWmVwSV9KUmZvOUFBNGNfdWJINDdGV1hLQWlkazd3YmpVSldhY29JNXYw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_003",
+    "title": "U.S. imports remain strong as container rates split across major trade lanes",
+    "date": "2026-12-15",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "U.S. imports remain strong as container rates split across major trade lanes  Home Textiles Today",
+    "source": "Home Textiles Today",
+    "links": [
+      {
+        "label": "Home Textiles Today",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEFHNXFQYlU2UmlLUS1pcy1ubDRqMUd4YzVBYVRTajRuZjNaMGdpb0kwVElCeHJ0dDNWQ3FjRkI5dDA4QzNqQUx5VTJOWUJPZDRubFotSU1hS1N3cl83MlBSSEczb1Z6WVdsdm1ianpDdkF4M0E0QTB4THlraU1kS01NbFNsZFREblI4MzJ5NHdmemp5dVFJNEtoTERITmY0QU9TUW1ESXFxRTFzcU5JMnN0Vl9xV0IwSnN4TlJuUEpXSW8?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_004",
+    "title": "Fears Over Freight Costs",
+    "date": "2026-12-15",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Fears Over Freight Costs  Sarawak Tribune",
+    "source": "Sarawak Tribune",
+    "links": [
+      {
+        "label": "Sarawak Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByaElYbWZtZUdGcHZjcWlyQ1JYMkVreDZERFgyVm9NbmxReDc1NHJaMFhIcWtrOXo1MFc1Nk1oNjdXUXBNeHMzb1JfZkV1ckVmUURwZ0hId2VYQm4zQ3JRWnlMb2hVUGc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_005",
+    "title": "Rising Freight Pushes Grain Delivery Costs Higher Overseas",
+    "date": "2026-12-14",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Rising Freight Pushes Grain Delivery Costs Higher Overseas  RFD-TV",
+    "source": "RFD-TV",
+    "links": [
+      {
+        "label": "RFD-TV",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGpvU1NnSzNHME9oY1N2b2Iybm5DSzR0bE5UOTJvdmJiTUUyWW8wNDlvbnZsRElwSHNIY2s2LWE0SW1UR3BkVkMzeEVJaEM0UDRwRF9ROFlsb3N6d3BnYU5QTG4yQmlLZzVUSXdHWHVKVjZTQmxFZk5IaFJhaDhSRkdMWnZKbm8?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_006",
     "title": "CMA CGM raises Asia–Mediterranean freight rates and updates West Africa surcharges",
     "date": "2026-12-14",
     "route": "",
@@ -15,67 +90,7 @@
     ]
   },
   {
-    "id": "fw_auto_002",
-    "title": "Asia-US Container Rates Fall Further; Liquid Chemical Tanker Rates Steady - News and Statistics",
-    "date": "2026-12-14",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Asia-US Container Rates Fall Further; Liquid Chemical Tanker Rates Steady - News and Statistics  IndexBox",
-    "source": "IndexBox",
-    "links": [
-      {
-        "label": "IndexBox",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYllqajBkdTdZQXVBdTFGeVhKM0M1ZTdscHlrZEg4b2ZrcVl4emdybThjeHFyZFVBa1QydVFuejhmTUFqUG5aTVhsdXFLcTRISTNYVEhTS3RQWlJ4T2otSFZQWWF1dEc1VHMxVFZMUTZpVEl6UVdPWGNBYVNWNDdpQUFlaDlXS0V3ZmFqcXRTRTdRNjZRcjZCY3VfSmxNaEJZSHdWTlBLQVVfUktQa1hZ?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_003",
-    "title": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand",
-    "date": "2026-12-13",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand  ABC17NEWS",
-    "source": "ABC17NEWS",
-    "links": [
-      {
-        "label": "ABC17NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTcyVzlFbmUxYVJtVWhBa3Jyc29yTUhnQXBoWmdKVUZiT056ZDZsdnVHZExWOG9QeWFBZ0dUdzBhMlV2aTdMSm1UQ3pfQ1NfRWUwdkF4aEUwRVpSNVJzcHNibTRTb25MWFRRemk1anBTRTVUOVo5MFBYblFOOVIteHJnNl8tSEJGR0NrY1Zxb1FEejR0SFgyMzZBSFBVS3liRktZNHVOZ0E2aDl6cDZfdHlMMnN0TGl5OXlXclkwVEVWdDlKNXFMa2dn?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_004",
-    "title": "World Container Index – 10 December 2026",
-    "date": "2026-12-11",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "World Container Index – 10 December 2026  Daily Cargo News",
-    "source": "Daily Cargo News",
-    "links": [
-      {
-        "label": "Daily Cargo News",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lZkJ2NWQ5WWl5ODJwdmxucWVjWVBETnBUUmttenY3QzBrQW1aSDJxaW8yUU05dFNJdFhoNEwwUEpONDVxQ3EwS1dfbFNqSjJHUlpKWFRGdnlMMzVQVEo2Y2pCQUQ5cE9TekZ6bm56R0FtUzJyaU9oVdIBiAFBVV95cUxQYWlVdzV6cnpyTUJNeE5uYU5TWmNWeDU5bVYxT1IyVDhQY2tOVE5oUjdRNm1ZRE1FX09vYW1CQndwelhiWHZXNFRPbU5oeW9uc0xXZGZKTERQTVFFeDNhR0NWd09ab2ZQMDNoNWF4UTZfMGRCOWpHclQxUGJ2MW5RRlJKd2Z2LVhi?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_005",
-    "title": "Freightos Weekly Update: Asia–Europe rates surge as Transpacific prices continue to ease",
-    "date": "2026-12-09",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Freightos Weekly Update: Asia–Europe rates surge as Transpacific prices continue to ease  Container News",
-    "source": "Container News",
-    "links": [
-      {
-        "label": "Container News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzNuUXJBNWh0cl81MHppbjNFVHAxcl9PTjA0TWJoXzNzM0dXZU50aE0xSXZlTzVoNDRPWGhCWnhfYS01cWNiOEdfb09WOU51NVFrcHM5WjM1UXNyVTBRRlhjZm81OWR4RHp2Wm1ISjdRcFBwaUhGQWdvSkhia3NpQWprZkY4Zy1BYlUyQ3ctdUtpbDlKdG1DaUpEcTBwLTRCUWxrQzkzT3dyODNRT21sYkxyemdKUQ?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_006",
+    "id": "fw_auto_007",
     "title": "Container freight rates diverge as Chinese indexes rebound and Transpacific weakness persists",
     "date": "2026-12-01",
     "route": "",
@@ -90,7 +105,7 @@
     ]
   },
   {
-    "id": "fw_auto_007",
+    "id": "fw_auto_008",
     "title": "Drewry WCI declines 3.4%, but freight rates set to rebound",
     "date": "2026-11-27",
     "route": "",
@@ -100,22 +115,7 @@
     "links": [
       {
         "label": "Fibre2Fashion",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmlQTkNrcVB5UVJIRXVqR2FjNUZlZnRXWDFpYzVsSGNLU0NzVWVCSV9IRVd1V2w1N29jLV9vMzYtblROTlVjLXl2RHhpN0ppek50QUo0a0ljaWJXanRkQ0RlRFpaaFlrd05EdjhkWEp5RXFGZU5OMWtJc3QtWThBQV91eng0NEdHdDRDWmc4SXpjUjBRTDVrelJmVEcxcVU5NEVZYnhCRE85Z0pXRWZwZlVyWWpIUENDMWRpcWU3Z245ZmNxX2c?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_008",
-    "title": "Drewry: The World Container Index decreased 3% this week 48-2026",
-    "date": "2026-11-27",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Drewry: The World Container Index decreased 3% this week 48-2026  Shipping Telegraph",
-    "source": "Shipping Telegraph",
-    "links": [
-      {
-        "label": "Shipping Telegraph",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMloxTWlHbXNTUlRsc240eml5ckhyQk5QU3hlTjJlTWVROHoyV1lKUHZvblVicFpSR3VVaUNBUTUwQWZvdzd2aVJSdzJGckNrTDhueDFxbkd3V0ltMzVLQXg3RDk4Mnc0Q3pWaklfcERzeHVQTHJCc1AxTFNPQTBad0wta000d09mYUNNeVVHcVptRDk3VmtxaXEtOUxsOF9GMnNxZF9uX0t0QQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXJoTkljYmtiTkZLcXVqanZraklLVVZiSHBCME1KdWo2YldDT1M0V2VsWUhvVnZXM3d4WVI3cEI2aTFzaVU1S1JWbDFyeWFBel9Eb0pfTjY1WGwtRXUzMWoyZ0xkal9NZ1NlZGhQZlRzajZsY2FtN3hOY05lRHpDOGJTdXdleWNucGNwck5VZWZzOWZjcUZwTjE5cVhwZG4xYmJZbUNYOG1nXzBkM1NUQl9nZHB0NnE4djNEVlp4SnlfS0Rabmk1NHhxWExTaU5DcDVFUw?oc=5"
       }
     ]
   }
