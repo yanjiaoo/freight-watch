@@ -1,6 +1,66 @@
 [
   {
     "id": "fw_auto_001",
+    "title": "Goldman Sachs Sees Elevated Oil Shipping Costs In 2027",
+    "date": "2026-12-18",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Goldman Sachs Sees Elevated Oil Shipping Costs In 2027  Forbes Middle East",
+    "source": "Forbes Middle East",
+    "links": [
+      {
+        "label": "Forbes Middle East",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQamJKZXNMQzFXWjh3V2I1UExkZEtpX0pQZExLdUpKcGo2VGhnVmRTQU1pOGs0QjNoWVBSWmRUMFZrd2V1dHczRGNzRDBDS3lyMEY5aEhURlp1QXdFSmh2aC1Teks5cHlfdE9QTldvaGR2YWx5MWxhU0JMWnRXTE8xLS0zVjFYTENhcXc3MkVhX3ZiQmtxRFhGS3lsLWp4ZnN3SzZCWEVuci1GM0tPU1NiZ3BzUElFa1FYTGdtSlVmNVZMT28xUHlLTkxTSkw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_002",
+    "title": "Hapag-Lloyd announces US$1,000 per-container freight rate hike on India–North America and Europe trade routes from January 2027",
+    "date": "2026-12-18",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Hapag-Lloyd announces US$1,000 per-container freight rate hike on India–North America and Europe trade routes from January 2027  India Shipping News",
+    "source": "India Shipping News",
+    "links": [
+      {
+        "label": "India Shipping News",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNlRWMGNCUk5OcF9aUzZhTXpGaEpoU1lOTXF6bWJwc1NmYi1IRlc0RllGZG1iWE9BbUFiazBORkwwMnRZUy1xZTJYdjNzZWg3NWFJYmRvd3BCdkJLS2R2MTlRYnllUk4yLWVLcGN5S05CV3FiZFU4YlZjN1E2ODd4ZXNhdUVDdm05b1djWnFwSUtxTEJ3T1hicDZKOU9MMU1FZHdFUVNmNVh1YWZLWmVHVGlBYW5MSEVrVkdvMmNJWnJPWnNNemh4eUtzaEdGR29CaG1NTjU5ay1rNFgwR0tJX2pKNEdEbktXUjlYLWpHNlZXWTNLYjEzOG1rakhXcTg?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_003",
+    "title": "CMA CGM raises Asia–Mediterranean freight rates by US$1,000 per 40-foot container from January",
+    "date": "2026-12-18",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "CMA CGM raises Asia–Mediterranean freight rates by US$1,000 per 40-foot container from January  Maritime Gateway",
+    "source": "Maritime Gateway",
+    "links": [
+      {
+        "label": "Maritime Gateway",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcW8zdy1LZmU1QnBJS084T2RZN2hIaEx1SHVYUnh5QkFkdE5KSnhaSkNjVU5aYmFtNWYzbFk2YWdfa0xmTC1yX2FzZ0pHY0FLMGtrTGtTWHE2U1M1VldDQTFHa2Exakp3YnNZSFhOcUFEekxEdVVHUFNHY0xlUlNEZk82X0JBdlVlYVBRTmtBb3R2ZnloMHJGWDZHV3V4UU14VHNpU1RNZVFZbTRGYzNXcjdkLWxwTkFIR0lYRl94bGwxTG8?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_004",
+    "title": "Over 60% Of Surveyed Cargo Owners Would Not Accept A Green Shipping Premium Above 15%",
+    "date": "2026-12-17",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Over 60% Of Surveyed Cargo Owners Would Not Accept A Green Shipping Premium Above 15%  Marine Insight",
+    "source": "Marine Insight",
+    "links": [
+      {
+        "label": "Marine Insight",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTa013aDk1bFRzSEFSSnpGcVJmRmpjeldNaXFoVVVsSm51SDB3NUxnTWVCZTBheUhkZC1mTzIzNkd1TkNHTXJqWThzaE5hYk5oZWRhNFJMYlhUVHlnQ1Rxb2ZOcmVwNnlNZFdMbVBDaUVSbjFP?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_005",
     "title": "Freightos Weekly Update: Transpac and Asia-Europe ocean rates continue to diverge",
     "date": "2026-12-16",
     "route": "",
@@ -15,7 +75,22 @@
     ]
   },
   {
-    "id": "fw_auto_002",
+    "id": "fw_auto_006",
+    "title": "Container shipping rates: Shanghai–Los Angeles $6,523, New York $7,386 (Drewry)",
+    "date": "2026-12-16",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Container shipping rates: Shanghai–Los Angeles $6,523, New York $7,386 (Drewry)  globaloilshock.com",
+    "source": "globaloilshock.com",
+    "links": [
+      {
+        "label": "globaloilshock.com",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5R2hCNlZYVnpWU2NaUzhaS0g2TGZqRHF5TG9qOUt6ZHRucEFZWF9NelFpQVlVMG0xdVBfeGY5dURjV1JSUUZ4bV9rYVVqR0RSS0owRS1xS0gtVGUyQl9BMmpXOGtuSTROVk53Tg?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_007",
     "title": "Global Container Freight Rates Rise for Third Consecutive Week",
     "date": "2026-12-16",
     "route": "",
@@ -30,67 +105,7 @@
     ]
   },
   {
-    "id": "fw_auto_003",
-    "title": "U.S. imports remain strong as container rates split across major trade lanes",
-    "date": "2026-12-15",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "U.S. imports remain strong as container rates split across major trade lanes  Home Textiles Today",
-    "source": "Home Textiles Today",
-    "links": [
-      {
-        "label": "Home Textiles Today",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEFHNXFQYlU2UmlLUS1pcy1ubDRqMUd4YzVBYVRTajRuZjNaMGdpb0kwVElCeHJ0dDNWQ3FjRkI5dDA4QzNqQUx5VTJOWUJPZDRubFotSU1hS1N3cl83MlBSSEczb1Z6WVdsdm1ianpDdkF4M0E0QTB4THlraU1kS01NbFNsZFREblI4MzJ5NHdmemp5dVFJNEtoTERITmY0QU9TUW1ESXFxRTFzcU5JMnN0Vl9xV0IwSnN4TlJuUEpXSW8?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_004",
-    "title": "Fears Over Freight Costs",
-    "date": "2026-12-15",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Fears Over Freight Costs  Sarawak Tribune",
-    "source": "Sarawak Tribune",
-    "links": [
-      {
-        "label": "Sarawak Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByaElYbWZtZUdGcHZjcWlyQ1JYMkVreDZERFgyVm9NbmxReDc1NHJaMFhIcWtrOXo1MFc1Nk1oNjdXUXBNeHMzb1JfZkV1ckVmUURwZ0hId2VYQm4zQ3JRWnlMb2hVUGc?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_005",
-    "title": "Rising Freight Pushes Grain Delivery Costs Higher Overseas",
-    "date": "2026-12-14",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Rising Freight Pushes Grain Delivery Costs Higher Overseas  RFD-TV",
-    "source": "RFD-TV",
-    "links": [
-      {
-        "label": "RFD-TV",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGpvU1NnSzNHME9oY1N2b2Iybm5DSzR0bE5UOTJvdmJiTUUyWW8wNDlvbnZsRElwSHNIY2s2LWE0SW1UR3BkVkMzeEVJaEM0UDRwRF9ROFlsb3N6d3BnYU5QTG4yQmlLZzVUSXdHWHVKVjZTQmxFZk5IaFJhaDhSRkdMWnZKbm8?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_006",
-    "title": "CMA CGM raises Asia–Mediterranean freight rates and updates West Africa surcharges",
-    "date": "2026-12-14",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "CMA CGM raises Asia–Mediterranean freight rates and updates West Africa surcharges  Container News",
-    "source": "Container News",
-    "links": [
-      {
-        "label": "Container News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORl9OU3dPYnVRNzJHXy1lS1AydUJLV0p1aTdlclBBbDRRTTBxNG5sRS0zQ25fOVdEeU1BVG41Q2ktYS0wRUl0TDJhblNaVmk5VmI0Y1pjVEpLN1FPY09OM2tHUVNlc0k0V1dPMWQ4Y2xlMGJzdzU3RHNudzdBQWhWVFVVQ2xwU2tHLTZJOUJfbUM0eTRGdnlkMUY0aU93OTROVGxfamZsZ2hBSFoyaE1n?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_007",
+    "id": "fw_auto_008",
     "title": "Container freight rates diverge as Chinese indexes rebound and Transpacific weakness persists",
     "date": "2026-12-01",
     "route": "",
@@ -101,21 +116,6 @@
       {
         "label": "Container News",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnVEU2QwSUhpc2FQT0tRWmFUMXZXaXM1LVp4WUVzTl9pZXp4b3l3WFpoblJsT1NnZ3JsWW5PNU1DMTMwX1dFV3AzZG5FVlozUmpiYnA2M2g3d1FSeTkwZ0lWbU9WQ3R5ZE56by1rcnJFcEpfM09hQmt3TUdJenZtdmE1TFM4T0YwTnlXdjJpbTg1d2RWVGdkel9YejRxQTJkTHVDTHdoX3VncmNRUUM3ODJSRzRiNURsMDNzcl93?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_008",
-    "title": "Drewry WCI declines 3.4%, but freight rates set to rebound",
-    "date": "2026-11-27",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Drewry WCI declines 3.4%, but freight rates set to rebound  Fibre2Fashion",
-    "source": "Fibre2Fashion",
-    "links": [
-      {
-        "label": "Fibre2Fashion",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXJoTkljYmtiTkZLcXVqanZraklLVVZiSHBCME1KdWo2YldDT1M0V2VsWUhvVnZXM3d4WVI3cEI2aTFzaVU1S1JWbDFyeWFBel9Eb0pfTjY1WGwtRXUzMWoyZ0xkal9NZ1NlZGhQZlRzajZsY2FtN3hOY05lRHpDOGJTdXdleWNucGNwck5VZWZzOWZjcUZwTjE5cVhwZG4xYmJZbUNYOG1nXzBkM1NUQl9nZHB0NnE4djNEVlp4SnlfS0Rabmk1NHhxWExTaU5DcDVFUw?oc=5"
       }
     ]
   }
