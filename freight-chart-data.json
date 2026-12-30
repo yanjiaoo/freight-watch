@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-30",
   "dataSource": "海运 Freightos Baltic Index (FBX)：https://fbx.freightos.com/ ；空运 Freightos Air Index：Freightos 官方周报 https://www.freightos.com/freight-resources/",
   "note": "海运为 Freightos Baltic Index (FBX) 即期运价($/FEU 40尺柜)，空运为 Freightos Air Index($/kg)，原油为 EIA 官方月度现货均价($/桶)。所有数值均可溯源到原始发布方，月度值为该月各期读数的算术平均，用了哪几期见 monthlySources。无法核实的数据不予收录；缺读数的月份为 null，不插值、不推算。",
   "months": [
@@ -976,6 +976,27 @@
         "west_coast": 7393,
         "east_coast": 9111,
         "north_europe": 4763
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "source": "FBX ticker",
+      "url": "https://fbx.freightos.com/",
+      "title": "Freightos Baltic Index",
+      "values": {
+        "west_coast": 7393,
+        "east_coast": 9111,
+        "north_europe": 4763
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Freightos Weekly Update",
+      "title": "US-CN truce extended to July, but frontloading still a factor – December 29, 2026 Update",
+      "url": "https://www.freightos.com/freight-resources/us-cn-truce-extended-to-july-but-frontloading-still-a-factor-december-29-2026-update/",
+      "values": {
+        "air_cn_us": 7.0,
+        "air_cn_eu": 4.0
       }
     }
   ]
