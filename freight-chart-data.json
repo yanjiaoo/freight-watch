@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2027-01-01",
   "dataSource": "海运 Freightos Baltic Index (FBX)：https://fbx.freightos.com/ ；空运 Freightos Air Index：Freightos 官方周报 https://www.freightos.com/freight-resources/",
   "note": "海运为 Freightos Baltic Index (FBX) 即期运价($/FEU 40尺柜)，空运为 Freightos Air Index($/kg)，原油为 EIA 官方月度现货均价($/桶)。所有数值均可溯源到原始发布方，月度值为该月各期读数的算术平均，用了哪几期见 monthlySources。无法核实的数据不予收录；缺读数的月份为 null，不插值、不推算。",
   "months": [
@@ -25,7 +25,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "routes": {
     "中国→美西 (FBX01)": {
@@ -52,7 +53,8 @@
         7017,
         7860,
         8266,
-        8196
+        8196,
+        7010
       ],
       "air_per_kg": [
         5.73,
@@ -77,7 +79,8 @@
         6.06,
         6.5,
         null,
-        9.25
+        9.25,
+        9.14
       ]
     },
     "中国→美东 (FBX03)": {
@@ -104,7 +107,8 @@
         9327,
         9665,
         9834,
-        9752
+        9752,
+        8713
       ],
       "air_per_kg": [
         5.73,
@@ -129,7 +133,8 @@
         6.06,
         6.5,
         null,
-        9.25
+        9.25,
+        9.14
       ]
     },
     "中国→北欧 (FBX11)": {
@@ -156,7 +161,8 @@
         5047,
         4181,
         3378,
-        3463
+        3463,
+        4237
       ],
       "air_per_kg": [
         3.35,
@@ -181,7 +187,8 @@
         4.19,
         null,
         3.58,
-        4.8
+        4.8,
+        4.31
       ]
     }
   },
@@ -806,169 +813,57 @@
         }
       ],
       "reportCount": 15
+    },
+    "2026-12": {
+      "method": "18 期读数算术平均",
+      "reports": [
+        {
+          "date": "2026-12-01",
+          "url": "https://www.freightos.com/freight-resources/new-tariffs-could-spur-more-frontloading-december-1-2026-update/",
+          "source": "Freightos Weekly Update"
+        },
+        {
+          "date": "2026-12-02",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-12-03",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-12-04",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-12-08",
+          "url": "https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/",
+          "source": "Freightos Weekly Update"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        },
+        {
+          "date": "2026-12-12",
+          "url": "https://fbx.freightos.com/",
+          "source": "FBX ticker"
+        }
+      ],
+      "reportCount": 18
     }
   },
   "pendingReadings": [
     {
-      "date": "2026-12-01",
-      "source": "Freightos Weekly Update",
-      "title": "New tariffs could spur more frontloading – December 1, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/new-tariffs-could-spur-more-frontloading-december-1-2026-update/",
-      "values": {
-        "air_cn_us": 10.75
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 7462,
-        "east_coast": 9054,
-        "north_europe": 3522
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 7462,
-        "east_coast": 9054,
-        "north_europe": 3522
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 7462,
-        "east_coast": 9054,
-        "north_europe": 3522
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6824,
-        "east_coast": 8509,
-        "north_europe": 4071
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Freightos Weekly Update",
-      "title": "Asia – Europe ocean rates climbing, while transpac cools – December 8, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/",
-      "values": {
-        "air_cn_eu": 4.59
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6824,
-        "east_coast": 8509,
-        "north_europe": 4071
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6624,
-        "east_coast": 8341,
-        "north_europe": 4450
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Freightos Weekly Update",
-      "title": "Transpac and Asia-Europe ocean rates continue to diverge – December 15, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/transpac-and-asia-europe-ocean-rates-continue-to-diverge-december-15-2026-update/",
-      "values": {
-        "air_cn_us": 9.68,
-        "air_cn_eu": 4.48
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6624,
-        "east_coast": 8341,
-        "north_europe": 4450
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6624,
-        "east_coast": 8341,
-        "north_europe": 4450
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6811,
-        "east_coast": 8616,
-        "north_europe": 4497
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6811,
-        "east_coast": 8616,
-        "north_europe": 4497
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Freightos Weekly Update",
-      "title": "Transpac ocean rates rebounding on possible frontloading – December 15, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/transpac-ocean-rates-rebounding-on-possible-frontloading-december-15-2026-update/",
-      "values": {
-        "air_cn_eu": 4.18
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 6811,
-        "east_coast": 8616,
-        "north_europe": 4497
-      }
-    },
-    {
-      "date": "2026-12-28",
+      "date": "2027-01-01",
       "source": "FBX ticker",
       "url": "https://fbx.freightos.com/",
       "title": "Freightos Baltic Index",
@@ -976,27 +871,6 @@
         "west_coast": 7393,
         "east_coast": 9111,
         "north_europe": 4763
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "source": "FBX ticker",
-      "url": "https://fbx.freightos.com/",
-      "title": "Freightos Baltic Index",
-      "values": {
-        "west_coast": 7393,
-        "east_coast": 9111,
-        "north_europe": 4763
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "source": "Freightos Weekly Update",
-      "title": "US-CN truce extended to July, but frontloading still a factor – December 29, 2026 Update",
-      "url": "https://www.freightos.com/freight-resources/us-cn-truce-extended-to-july-but-frontloading-still-a-factor-december-29-2026-update/",
-      "values": {
-        "air_cn_us": 7.0,
-        "air_cn_eu": 4.0
       }
     }
   ]
